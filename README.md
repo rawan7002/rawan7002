@@ -24,8 +24,9 @@ Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS
 
 ---
 
-### 📌 Projeto em Destaque
+### 📌 Projetos em Destaque
 - **[Kaline-Marcal](https://github.com/rawan7002/Kaline-Marcal)** — Site institucional profissional desenvolvido com React, TypeScript, Tailwind CSS e Firebase Hosting, com foco em performance e SEO técnico.
+- **[O Carreteiro Filhos](https://carreteirofilhos.web.app/)** — Aplicação web e catálogo comercial com painel administrativo, gráficos (Recharts) e geração de PDFs (jsPDF), desenvolvida com React, TypeScript, Tailwind CSS e Firebase. *(Repositório privado)*
 
 ---
 
