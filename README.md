@@ -1,4 +1,4 @@
-# Olá, eu sou o Rawan Deywysson 👋
+# Olá, eu sou o Rawan Souza 👋
 
 Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS)**, focado em desenvolvimento web moderno, criação de interfaces responsivas e aplicações com boas práticas de código e SEO.
 
