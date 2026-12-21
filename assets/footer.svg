@@ -1,16 +1,16 @@
 <svg width="900" height="80" viewBox="0 0 900 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
   <defs>
     <linearGradient id="waveGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.4" />
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.65" />
     </linearGradient>
     <clipPath id="footerClip">
       <rect width="900" height="80" rx="12" />
     </clipPath>
   </defs>
   <g clip-path="url(#footerClip)">
-    <path d="M0 44 C 150 20, 300 66, 450 40 C 600 16, 750 62, 900 36 L 900 80 L 0 80 Z" fill="url(#waveGrad)" fill-opacity="0.35">
+    <path d="M0 44 C 150 20, 300 66, 450 40 C 600 16, 750 62, 900 36 L 900 80 L 0 80 Z" fill="url(#waveGrad)" fill-opacity="0.5">
       <animate
         attributeName="d"
         dur="8s"
@@ -19,7 +19,7 @@
                 M0 32 C 150 60, 300 18, 450 46 C 600 66, 750 20, 900 48 L 900 80 L 0 80 Z;
                 M0 44 C 150 20, 300 66, 450 40 C 600 16, 750 62, 900 36 L 900 80 L 0 80 Z" />
     </path>
-    <path d="M0 54 C 180 30, 340 70, 520 48 C 700 26, 800 62, 900 44 L 900 80 L 0 80 Z" fill="#0D1117" fill-opacity="0.82">
+    <path d="M0 54 C 180 30, 340 70, 520 48 C 700 26, 800 62, 900 44 L 900 80 L 0 80 Z" fill="#0B192F" fill-opacity="0.88">
       <animate
         attributeName="d"
         dur="6s"
