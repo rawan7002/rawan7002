@@ -5,6 +5,7 @@ Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS
 ---
 
 ### 🚀 Sobre mim
+- 🏢 Fundador da **[DevUp](https://devup-se.web.app/)** — empresa focada em sistemas sob medida, aplicações web, apps mobile e APIs escaláveis
 - 🎓 Graduando em **Sistemas de Informação** — IFS (Sergipe, Brasil)
 - 🎨 Especialista em **UX/UI Design** — foco em experiência do usuário, usabilidade e interfaces intuitivas
 - 💻 Construindo projetos web com **TypeScript, React, Tailwind CSS, Node.js e Java**
@@ -27,6 +28,12 @@ Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS
 ---
 
 ### 📌 Projetos em Destaque
+
+#### ⭐ Projeto Principal — **[DevUp](https://devup-se.web.app/)**
+Site oficial da minha empresa **DevUp**, especializada em sistemas sob medida, aplicações web, apps mobile e APIs escaláveis com engenharia de alta performance. Desenvolvido com React, TypeScript, Vite, Three.js e Firebase Hosting.
+
+[![Acessar DevUp](https://img.shields.io/badge/Acessar_DevUp-000000?style=for-the-badge&logo=firebase&logoColor=FFCA28)](https://devup-se.web.app/)
+
 - **[Kaline-Marcal](https://github.com/rawan7002/Kaline-Marcal)** — Site institucional profissional desenvolvido com React, TypeScript, Tailwind CSS e Firebase Hosting, com foco em performance e SEO técnico.
 - **[O Carreteiro Filhos](https://carreteirofilhos.web.app/)** — Aplicação web e catálogo comercial com painel administrativo, gráficos (Recharts) e geração de PDFs (jsPDF), desenvolvida com React, TypeScript, Tailwind CSS e Firebase. *(Repositório privado)*
 
