@@ -1,4 +1,8 @@
-# Olá, eu sou o Rawan Souza 👋
+<p align="center">
+  <img src="./assets/header.svg" alt="Rawan Deywysson — Fundador da DevUp, Especialista em UX/UI" width="100%" />
+</p>
+
+# Olá, eu sou o Rawan Deywysson 👋
 
 Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS)** e **especialista em UX/UI**, focado em desenvolvimento web moderno, criação de interfaces responsivas e aplicações com boas práticas de código e SEO.
 
@@ -41,3 +45,7 @@ Site oficial da minha empresa **DevUp**, especializada em sistemas sob medida, a
 
 ### 📫 Contato
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rawanps_/)
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="" width="100%" />
+</p>
