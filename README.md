@@ -1,12 +1,13 @@
 # Olá, eu sou o Rawan Souza 👋
 
-Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS)**, focado em desenvolvimento web moderno, criação de interfaces responsivas e aplicações com boas práticas de código e SEO.
+Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS)** e **especialista em UX/UI**, focado em desenvolvimento web moderno, criação de interfaces responsivas e aplicações com boas práticas de código e SEO.
 
 ---
 
 ### 🚀 Sobre mim
 - 🎓 Graduando em **Sistemas de Informação** — IFS (Sergipe, Brasil)
-- 💻 Construindo projetos web com **TypeScript, React, Tailwind CSS e Node.js**
+- 🎨 Especialista em **UX/UI Design** — foco em experiência do usuário, usabilidade e interfaces intuitivas
+- 💻 Construindo projetos web com **TypeScript, React, Tailwind CSS, Node.js e Java**
 - 🌱 Sempre evoluindo em arquitetura front-end, performance e boas práticas de engenharia de software
 
 ---
@@ -17,6 +18,7 @@ Estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
